@@ -1,0 +1,104 @@
+sources:
+  - id: ifc_overview
+    title: Industry Foundation Classes (IFC)
+    type: overview
+    authority: official
+    priority: high
+    schema_version: general
+    url: https://technical.buildingsmart.org/standards/ifc/?lang=en
+
+  - id: ifc43_docs_root
+    title: IFC 4.3.2 Documentation
+    type: primary_schema_docs
+    authority: official
+    priority: critical
+    schema_version: IFC4X3_ADD2
+    url: https://ifc43-docs.standards.buildingsmart.org/
+
+  - id: ifc43_docs_index
+    title: IFC 4.3.2 HTML Index
+    type: primary_schema_docs
+    authority: official
+    priority: critical
+    schema_version: IFC4X3_ADD2
+    url: https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/index.htm
+
+  - id: ifc43_docs_toc
+    title: IFC 4.3.2 HTML Table of Contents
+    type: primary_schema_docs
+    authority: official
+    priority: critical
+    schema_version: IFC4X3_ADD2
+    url: https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/toc.html
+
+  - id: ifc4_release_docs
+    title: IFC4 Add2 TC1 Official Release
+    type: legacy_release_docs
+    authority: official
+    priority: high
+    schema_version: IFC4
+    url: https://standards.buildingsmart.org/IFC/RELEASE/IFC4/ADD2_TC1/HTML/
+
+  - id: ifc2x3_release_docs
+    title: IFC2x3 TC1 Official Release
+    type: legacy_release_docs
+    authority: official
+    priority: high
+    schema_version: IFC2X3
+    url: https://standards.buildingsmart.org/IFC/RELEASE/IFC2x3/TC1/HTML/
+
+  - id: ifc43_dev_repo
+    title: buildingSMART IFC4.3.x-development
+    type: source_repo
+    authority: official
+    priority: critical
+    schema_version: IFC4X3_ADD2
+    url: https://github.com/buildingSMART/IFC4.3.x-development
+
+  - id: ifc43_reference_schemas
+    title: IFC4.3 reference_schemas
+    type: schema_artifacts
+    authority: official
+    priority: high
+    schema_version: IFC4X3_ADD2
+    url: https://github.com/buildingSMART/IFC4.3.x-development/tree/master/reference_schemas
+
+  - id: ifc_implementation_guidance
+    title: IFC Implementation Guidance
+    type: implementation_guidance
+    authority: official
+    priority: medium
+    schema_version: general
+    url: https://technical.buildingsmart.org/resources/ifcimplementationguidance/
+
+  - id: ifc_sample_test_files
+    title: buildingSMART Sample-Test-Files
+    type: examples
+    authority: official
+    priority: medium
+    schema_version: mixed
+    url: https://github.com/buildingSMART/Sample-Test-Files
+
+  - id: bsdd_overview
+    title: buildingSMART Data Dictionary
+    type: semantic_dictionary
+    authority: official
+    priority: medium
+    schema_version: general
+    url: https://www.buildingsmart.org/users/services/buildingsmart-data-dictionary/
+
+  - id: bsdd_in_ifc_and_ids
+    title: Referencing bSDD in IFC and IDS
+    type: cross_standard_guidance
+    authority: official
+    priority: medium
+    schema_version: general
+    url: https://technical.buildingsmart.org/services/bsdd/referencing-bsdd-in-ids-and-ifc/
+
+  - id: bsdd_data_structure
+    title: Data structure of bSDD
+    type: semantic_dictionary_structure
+    authority: official
+    priority: low
+    schema_version: general
+    url: https://technical.buildingsmart.org/services/bsdd/data-structure/
